@@ -1,0 +1,12 @@
+CATEGORIES = ["水電", "網路", "家具", "其他"]
+URGENCIES = ["高", "中", "低"]  # 順序就是查詢時的排序順序
+BUILDINGS = ["A棟", "B棟", "C棟"]
+STATUSES = ["待處理", "處理中", "已完成"]
+NEW_STATUS = "待處理"
+DONE_STATUS = "已完成"
+DEFAULT_URGENCY = "中"
+UNKNOWN = "未知"
+ALL = "全部"
+MAX_LENGTH = 300
+MODEL = "openai/gpt-oss-20b"
+DB_FILE = "repairs.db"
