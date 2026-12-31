@@ -40,7 +40,7 @@ def change_status(ticket_id, status, db_file=config.DB_FILE):
     ticket_id = int(ticket_id)
     ticket = db.get_ticket(db_file, ticket_id)
     if ticket is None:
-        return f"找不到 {ticket_id} 號報修單。"
+        return f"找不到 {ticket_id} 號報修單。。"
     if status not in config.STATUSES:
         return "請選擇正確的狀態。"
     if ticket["status"] == config.DONE_STATUS:
