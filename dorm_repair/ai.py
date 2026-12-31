@@ -12,7 +12,8 @@ SYSTEM_PROMPT = (
     f"棟別只能是：{'、'.join(config.BUILDINGS)}。\n"
     f"看不出是什麼問題時，類別填{config.UNKNOWN}；"
     f"是具體問題但不屬於其他類別時，類別填其他。\n"
-    f"描述沒有提到棟別時，棟別填{config.UNKNOWN}，不可以猜。"
+    f"描述沒有提到棟別時，棟別填{config.UNKNOWN}，不可以猜。\n"
+    "描述中有漏水、停電、跳電時，緊急程度一律為高。"
 )
 
 
