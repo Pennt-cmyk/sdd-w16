@@ -26,7 +26,7 @@ def on_query(category):
 def build_ui():
     with gr.Blocks(title="AI 宿舍報修系統") as demo:
         gr.Markdown("# AI 宿舍報修系統")
-
+        gr.Markdown("使用說明：可勾選是否使用假 AI 模式；填寫報修描述後送出，再到「查詢報修單」篩選或更新狀態。")
         with gr.Tab("新增報修"):
             description = gr.Textbox(label="問題描述", lines=3,
                                      placeholder="例如：A棟三樓走廊的燈不亮了")
