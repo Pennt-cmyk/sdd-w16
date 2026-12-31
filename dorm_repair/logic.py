@@ -22,8 +22,7 @@ def add_report(description, analyze, db_file=config.DB_FILE):
         db_file, text, result["category"], result["urgency"],
         result["building"], config.NEW_STATUS,
     )
-    return (f"已建立報修單 {ticket_id} 號：{result['building']}{result['category']}"
-            f"（緊急程度：{result['urgency']}）。")
+    return (f"已建立報修單 {new_id} 號：{building}＋{category}（緊急程度：{urgency}）。維修人員將於 24 小時內聯絡。")
 
 
 def query_reports(category, db_file=config.DB_FILE):
